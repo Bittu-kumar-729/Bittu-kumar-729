@@ -28,8 +28,8 @@ Aspiring software engineer passionate about problem-solving, web development and
 
 | Repository | What you'll find |
 | --- | --- |
-| [WEB-DEV](https://github.com/bittu629929/WEB-DEV) | HTML, CSS and JavaScript exercises, responsive layouts and browser-based mini-projects. |
-| [DSA](https://github.com/bittu629929/DSA) | Java and C practice covering arrays, searching, sorting, linked lists, queues, hashing and recursion. |
+| [WEB-DEV](https://github.com/Bittu-kumar-729/WEB-DEV) | HTML, CSS and JavaScript exercises, responsive layouts and browser-based mini-projects. |
+| [DSA](https://github.com/Bittu-kumar-729/DSA) | Java and C practice covering arrays, searching, sorting, linked lists, queues, hashing and recursion. |
 
 ## Certification
 
