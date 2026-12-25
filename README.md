@@ -1,6 +1,6 @@
 # Hi, I'm Bittu Kumar 👋
 
-**B.Tech Computer Science & Engineering (AI & ML) | Haldia Institute of Technology 
+**B.Tech Computer Science & Engineering (AI & ML) | Haldia Institute of Technology**
 
 Aspiring software engineer passionate about problem-solving, web development and applied machine learning. I enjoy learning by building practical projects and documenting my progress.
 
@@ -28,6 +28,7 @@ Aspiring software engineer passionate about problem-solving, web development and
 
 | Repository | What you'll find |
 | --- | --- |
+| [Personal Portfolio](https://github.com/Bittu-kumar-729/Bittu-kumar-729.github.io) | Personal website showcasing my projects, skills, education and certification. |
 | [React-Projects](https://github.com/Bittu-kumar-729/React-Projects) | React learning applications: Daylist task manager and Skylens weather dashboard. |
 | [WEB-DEV](https://github.com/Bittu-kumar-729/WEB-DEV) | HTML, CSS and JavaScript exercises, responsive layouts and browser-based mini-projects. |
 | [DSA](https://github.com/Bittu-kumar-729/DSA) | Java and C practice covering arrays, searching, sorting, linked lists, queues, hashing and recursion. |
