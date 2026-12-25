@@ -1,6 +1,6 @@
 # Hi, I'm Bittu Kumar 👋
 
-**B.Tech Computer Science & Engineering (AI & ML) | Haldia Institute of Technology | Class of 2028**
+**B.Tech Computer Science & Engineering (AI & ML) | Haldia Institute of Technology 
 
 Aspiring software engineer passionate about problem-solving, web development and applied machine learning. I enjoy learning by building practical projects and documenting my progress.
 
